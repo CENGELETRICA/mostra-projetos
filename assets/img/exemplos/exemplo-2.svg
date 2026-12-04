@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+<defs><pattern id="d" width="30" height="30" patternUnits="userSpaceOnUse"><circle cx="15" cy="15" r="2" fill="#d6dde7"/></pattern></defs>
+<rect width="1200" height="900" fill="#eef1f5"/>
+<rect width="1200" height="900" fill="url(#d)"/>
+<g fill="none" stroke="#b7c2d2" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="160" y="140" width="880" height="520" rx="18" fill="#fff"/>
+<line x1="270" y1="140" x2="270" y2="660" stroke="#d6dde7" stroke-width="2"/>
+<line x1="380" y1="140" x2="380" y2="660" stroke="#d6dde7" stroke-width="2"/>
+<line x1="490" y1="140" x2="490" y2="660" stroke="#d6dde7" stroke-width="2"/>
+<line x1="600" y1="140" x2="600" y2="660" stroke="#d6dde7" stroke-width="2"/>
+<line x1="710" y1="140" x2="710" y2="660" stroke="#d6dde7" stroke-width="2"/>
+<line x1="820" y1="140" x2="820" y2="660" stroke="#d6dde7" stroke-width="2"/>
+<line x1="930" y1="140" x2="930" y2="660" stroke="#d6dde7" stroke-width="2"/>
+<line x1="160" y1="244" x2="1040" y2="244" stroke="#d6dde7" stroke-width="2"/>
+<line x1="160" y1="348" x2="1040" y2="348" stroke="#d6dde7" stroke-width="2"/>
+<line x1="160" y1="452" x2="1040" y2="452" stroke="#d6dde7" stroke-width="2"/>
+<line x1="160" y1="556" x2="1040" y2="556" stroke="#d6dde7" stroke-width="2"/>
+<path d="M160.0 400.0 L168.0 378.7 L176.0 357.7 L184.0 337.7 L192.0 318.9 L200.0 301.8 L208.0 286.6 L216.0 273.8 L224.0 263.6 L232.0 256.1 L240.0 251.5 L248.0 250.0 L256.0 251.5 L264.0 256.1 L272.0 263.6 L280.0 273.8 L288.0 286.6 L296.0 301.8 L304.0 318.9 L312.0 337.7 L320.0 357.7 L328.0 378.7 L336.0 400.0 L344.0 421.3 L352.0 442.3 L360.0 462.3 L368.0 481.1 L376.0 498.2 L384.0 513.4 L392.0 526.2 L400.0 536.4 L408.0 543.9 L416.0 548.5 L424.0 550.0 L432.0 548.5 L440.0 543.9 L448.0 536.4 L456.0 526.2 L464.0 513.4 L472.0 498.2 L480.0 481.1 L488.0 462.3 L496.0 442.3 L504.0 421.3 L512.0 400.0 L520.0 378.7 L528.0 357.7 L536.0 337.7 L544.0 318.9 L552.0 301.8 L560.0 286.6 L568.0 273.8 L576.0 263.6 L584.0 256.1 L592.0 251.5 L600.0 250.0 L608.0 251.5 L616.0 256.1 L624.0 263.6 L632.0 273.8 L640.0 286.6 L648.0 301.8 L656.0 318.9 L664.0 337.7 L672.0 357.7 L680.0 378.7 L688.0 400.0 L696.0 421.3 L704.0 442.3 L712.0 462.3 L720.0 481.1 L728.0 498.2 L736.0 513.4 L744.0 526.2 L752.0 536.4 L760.0 543.9 L768.0 548.5 L776.0 550.0 L784.0 548.5 L792.0 543.9 L800.0 536.4 L808.0 526.2 L816.0 513.4 L824.0 498.2 L832.0 481.1 L840.0 462.3 L848.0 442.3 L856.0 421.3 L864.0 400.0 L872.0 378.7 L880.0 357.7 L888.0 337.7 L896.0 318.9 L904.0 301.8 L912.0 286.6 L920.0 273.8 L928.0 263.6 L936.0 256.1 L944.0 251.5 L952.0 250.0 L960.0 251.5 L968.0 256.1 L976.0 263.6 L984.0 273.8 L992.0 286.6 L1000.0 301.8 L1008.0 318.9 L1016.0 337.7 L1024.0 357.7 L1032.0 378.7 L1040.0 400.0" stroke="#1463ff"/>
+</g>
+<g font-family="Inter, Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+<rect x="48" y="752" width="470" height="100" rx="16" fill="#ffffff" opacity=".92"/>
+<text x="76" y="806" font-size="30" font-weight="700" fill="#0e1a2b">Foto de exemplo 02</text>
+<text x="76" y="838" font-size="22" fill="#5b6879">Substitua por uma fotografia do projeto</text>
+</g>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+<defs><pattern id="d" width="30" height="30" patternUnits="userSpaceOnUse"><circle cx="15" cy="15" r="2" fill="#d6dde7"/></pattern></defs>
+<rect width="1200" height="900" fill="#eef1f5"/>
+<rect width="1200" height="900" fill="url(#d)"/>
+<g fill="none" stroke="#b7c2d2" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="420" y="220" width="360" height="360" rx="20" fill="#fff" stroke="#1463ff"/>
+<circle cx="465" cy="265" r="10" fill="#1463ff" stroke="none"/>
+<path d="M420 260 H330"/>
+<path d="M780 260 H870"/>
+<path d="M420 220 V130"/>
+<path d="M420 580 V670"/>
+<path d="M420 306 H330"/>
+<path d="M780 306 H870"/>
+<path d="M466 220 V130"/>
+<path d="M466 580 V670"/>
+<path d="M420 352 H330"/>
+<path d="M780 352 H870"/>
+<path d="M512 220 V130"/>
+<path d="M512 580 V670"/>
+<path d="M420 398 H330"/>
+<path d="M780 398 H870"/>
+<path d="M558 220 V130"/>
+<path d="M558 580 V670"/>
+<path d="M420 444 H330"/>
+<path d="M780 444 H870"/>
+<path d="M604 220 V130"/>
+<path d="M604 580 V670"/>
+<path d="M420 490 H330"/>
+<path d="M780 490 H870"/>
+<path d="M650 220 V130"/>
+<path d="M650 580 V670"/>
+<path d="M420 536 H330"/>
+<path d="M780 536 H870"/>
+<path d="M696 220 V130"/>
+<path d="M696 580 V670"/>
+</g>
+<g font-family="Inter, Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+<rect x="48" y="752" width="470" height="100" rx="16" fill="#ffffff" opacity=".92"/>
+<text x="76" y="806" font-size="30" font-weight="700" fill="#0e1a2b">Foto de exemplo 03</text>
+<text x="76" y="838" font-size="22" fill="#5b6879">Substitua por uma fotografia do projeto</text>
+</g>
+</svg>

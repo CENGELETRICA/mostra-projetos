@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mostra de Projetos | Engenharia Elétrica</title>
+<meta name="description" content="Mostra de projetos acadêmicos desenvolvidos por estudantes de Engenharia Elétrica, organizados por disciplina.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para os projetos</a>
+
+<header class="top">
+  <div class="wrap">
+    <div class="brand">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#0e1a2b"/><path d="M5 17h5l2.5-7 4 13 3-9 1.6 3H27" fill="none" stroke="#3d82ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span><b data-site="curso">Curso de Engenharia Elétrica</b><span class="dot" aria-hidden="true">·</span><span data-site="instituicao">Nome da instituição</span></span>
+    </div>
+    <div class="hero">
+      <h1><span data-site="titulo">Mostra de Projetos</span><span class="sep" aria-hidden="true">|</span><span class="sub" data-site="subtitulo">Engenharia Elétrica</span></h1>
+      <p class="lead" data-site="descricao">Um espaço que reúne projetos desenvolvidos por estudantes nas disciplinas do curso.</p>
+      <ul class="stats" id="stats" aria-label="Resumo da mostra"></ul>
+    </div>
+  </div>
+  <svg class="trace" id="trace" viewBox="0 0 1200 64" preserveAspectRatio="none" aria-hidden="true">
+    <path id="trace-path" pathLength="1" d="M0 32 H1200"/>
+  </svg>
+</header>
+
+<nav class="tabs-bar" aria-label="Disciplinas">
+  <div class="wrap">
+    <div class="tabs" id="tabs" role="tablist" aria-label="Disciplinas do curso">
+      <span class="ind" id="ind" aria-hidden="true"></span>
+    </div>
+  </div>
+</nav>
+
+<main id="conteudo" tabindex="-1">
+  <div class="wrap">
+    <p class="notice" id="aviso" hidden>
+      <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8.25" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 9v5M10 6.2v.1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      <span>Conteúdo de demonstração: os projetos marcados como <b>Exemplo</b> são espaços reservados e serão substituídos pelos trabalhos reais dos estudantes.</span>
+    </p>
+    <section class="panel" id="painel" role="tabpanel" aria-live="polite"></section>
+    <p class="erro" id="erro" hidden>Não foi possível carregar os projetos. Verifique se o arquivo <code>data/projetos.js</code> existe e não contém erros de digitação (vírgulas ou aspas faltando).</p>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div>
+      <p class="foot-t"><span data-site="titulo">Mostra de Projetos</span> · <span data-site="subtitulo">Engenharia Elétrica</span></p>
+      <p class="foot-s"><span data-site="curso">Curso de Engenharia Elétrica</span> — <span data-site="instituicao">Nome da instituição</span></p>
+      <p class="foot-s" data-site="rodape"></p>
+    </div>
+    <a class="to-top" href="#conteudo">Voltar ao topo
+      <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 13V3M3.5 7.5 8 3l4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+  </div>
+</footer>
+
+<dialog class="modal" id="modal" aria-labelledby="m-titulo"></dialog>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="data/projetos.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

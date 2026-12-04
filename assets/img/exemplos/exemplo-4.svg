@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+<defs><pattern id="d" width="30" height="30" patternUnits="userSpaceOnUse"><circle cx="15" cy="15" r="2" fill="#d6dde7"/></pattern></defs>
+<rect width="1200" height="900" fill="#eef1f5"/>
+<rect width="1200" height="900" fill="url(#d)"/>
+<g fill="none" stroke="#b7c2d2" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="150" y="190" width="900" height="420" rx="20" fill="#fff"/>
+<path d="M150 400 H1050" stroke="#d6dde7"/>
+<circle cx="200" cy="240" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="200" cy="280" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="200" cy="320" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="200" cy="480" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="200" cy="520" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="200" cy="560" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="240" cy="240" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="240" cy="280" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="240" cy="320" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="240" cy="480" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="240" cy="520" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="240" cy="560" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="280" cy="240" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="280" cy="280" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="280" cy="320" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="280" cy="480" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="280" cy="520" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="280" cy="560" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="320" cy="240" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="320" cy="280" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="320" cy="320" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="320" cy="480" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="320" cy="520" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="320" cy="560" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="360" cy="240" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="360" cy="280" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="360" cy="320" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="360" cy="480" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="360" cy="520" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="360" cy="560" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="400" cy="240" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="400" cy="280" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="400" cy="320" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="400" cy="480" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="400" cy="520" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="400" cy="560" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="440" cy="240" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="440" cy="280" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="440" cy="320" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="440" cy="480" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="440" cy="520" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="440" cy="560" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="480" cy="240" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="480" cy="280" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="480" cy="320" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="480" cy="480" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="480" cy="520" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="480" cy="560" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="520" cy="240" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="520" cy="280" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="520" cy="320" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="520" cy="480" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="520" cy="520" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="520" cy="560" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="560" cy="240" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="560" cy="280" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="560" cy="320" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="560" cy="480" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="560" cy="520" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="560" cy="560" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="600" cy="240" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="600" cy="280" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="600" cy="320" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="600" cy="480" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="600" cy="520" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="600" cy="560" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="640" cy="240" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="640" cy="280" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="640" cy="320" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="640" cy="480" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="640" cy="520" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="640" cy="560" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="680" cy="240" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="680" cy="280" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="680" cy="320" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="680" cy="480" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="680" cy="520" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="680" cy="560" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="720" cy="240" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="720" cy="280" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="720" cy="320" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="720" cy="480" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="720" cy="520" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="720" cy="560" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="760" cy="240" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="760" cy="280" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="760" cy="320" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="760" cy="480" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="760" cy="520" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="760" cy="560" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="800" cy="240" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="800" cy="280" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="800" cy="320" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="800" cy="480" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="800" cy="520" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="800" cy="560" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="840" cy="240" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="840" cy="280" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="840" cy="320" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="840" cy="480" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="840" cy="520" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="840" cy="560" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="880" cy="240" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="880" cy="280" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="880" cy="320" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="880" cy="480" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="880" cy="520" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="880" cy="560" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="920" cy="240" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="920" cy="280" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="920" cy="320" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="920" cy="480" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="920" cy="520" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="920" cy="560" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="960" cy="240" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="960" cy="280" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="960" cy="320" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="960" cy="480" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="960" cy="520" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="960" cy="560" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="1000" cy="240" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="1000" cy="280" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="1000" cy="320" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="1000" cy="480" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="1000" cy="520" r="5" fill="#b7c2d2" stroke="none"/>
+<circle cx="1000" cy="560" r="5" fill="#b7c2d2" stroke="none"/>
+<path d="M320 280 C320 200 520 200 520 280" stroke="#1463ff"/>
+<path d="M640 320 V520 M720 320 V520 M800 320 V520" stroke="#1463ff"/>
+<rect x="610" y="370" width="220" height="80" rx="10" fill="#eef1f5"/>
+</g>
+<g font-family="Inter, Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+<rect x="48" y="752" width="470" height="100" rx="16" fill="#ffffff" opacity=".92"/>
+<text x="76" y="806" font-size="30" font-weight="700" fill="#0e1a2b">Foto de exemplo 04</text>
+<text x="76" y="838" font-size="22" fill="#5b6879">Substitua por uma fotografia do projeto</text>
+</g>
+</svg>

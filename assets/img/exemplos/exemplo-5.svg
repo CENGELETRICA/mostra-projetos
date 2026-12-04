@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+<defs><pattern id="d" width="30" height="30" patternUnits="userSpaceOnUse"><circle cx="15" cy="15" r="2" fill="#d6dde7"/></pattern></defs>
+<rect width="1200" height="900" fill="#eef1f5"/>
+<rect width="1200" height="900" fill="url(#d)"/>
+<g fill="none" stroke="#b7c2d2" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M180 260 H264 V190 H348 V260 H432 V190 H516 H600 V260 H684 H768 V190 H852 H936 V260 H1020" stroke="#b7c2d2"/>
+<path d="M180 400 H264 H348 V330 H432 H516 V400 H600 H684 V330 H768 H852 H936 V400 H1020" stroke="#1463ff"/>
+<path d="M180 540 H264 V470 H348 H432 V540 H516 H600 V470 H684 H768 V540 H852 H936 V470 H1020" stroke="#b7c2d2"/>
+</g>
+<g font-family="Inter, Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+<rect x="48" y="752" width="470" height="100" rx="16" fill="#ffffff" opacity=".92"/>
+<text x="76" y="806" font-size="30" font-weight="700" fill="#0e1a2b">Foto de exemplo 05</text>
+<text x="76" y="838" font-size="22" fill="#5b6879">Substitua por uma fotografia do projeto</text>
+</g>
+</svg>

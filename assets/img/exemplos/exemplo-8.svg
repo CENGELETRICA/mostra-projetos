@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+<defs><pattern id="d" width="30" height="30" patternUnits="userSpaceOnUse"><circle cx="15" cy="15" r="2" fill="#d6dde7"/></pattern></defs>
+<rect width="1200" height="900" fill="#eef1f5"/>
+<rect width="1200" height="900" fill="url(#d)"/>
+<g fill="none" stroke="#b7c2d2" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="230" y="250" width="420" height="300" rx="20" fill="#fff" stroke="#1463ff"/>
+<rect x="300" y="320" width="140" height="160" rx="10"/>
+<path d="M650 300 H820"/>
+<circle cx="860" cy="300" r="28" fill="#eef1f5" stroke="#b7c2d2"/>
+<path d="M888 300 H960 V620"/>
+<path d="M650 366 H820"/>
+<circle cx="860" cy="366" r="28" fill="#fff" stroke="#1463ff"/>
+<path d="M888 366 H960 V620"/>
+<path d="M650 432 H820"/>
+<circle cx="860" cy="432" r="28" fill="#eef1f5" stroke="#b7c2d2"/>
+<path d="M888 432 H960 V620"/>
+<path d="M650 498 H820"/>
+<circle cx="860" cy="498" r="28" fill="#fff" stroke="#b7c2d2"/>
+<path d="M888 498 H960 V620"/>
+<path d="M920 620 H1000"/>
+</g>
+<g font-family="Inter, Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+<rect x="48" y="752" width="470" height="100" rx="16" fill="#ffffff" opacity=".92"/>
+<text x="76" y="806" font-size="30" font-weight="700" fill="#0e1a2b">Foto de exemplo 08</text>
+<text x="76" y="838" font-size="22" fill="#5b6879">Substitua por uma fotografia do projeto</text>
+</g>
+</svg>
