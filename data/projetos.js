@@ -36,7 +36,7 @@ window.MOSTRA = {
     "subtitulo": "Engenharia Elétrica",
     "descricao": "Um espaço que reúne projetos desenvolvidos por estudantes nas disciplinas do curso — dos primeiros circuitos com semicondutores aos sistemas embarcados com microcontroladores.",
     "curso": "Curso de Engenharia Elétrica",
-    "instituicao": "Nome da instituição",
+    "instituicao": "Fundação Universidade Federal de Rondônia",
     "rodape": "Site informativo e sem fins comerciais. Os créditos de cada projeto pertencem aos seus integrantes."
   },
   "disciplinas": [
