@@ -55,7 +55,7 @@ window.MOSTRA = {
             "Integrante C (exemplo)"
           ],
           "orientador": "Professor(a) responsável (exemplo)",
-          "semestre": "",
+          "semestre": "2026.2",
           "resumo": "Texto de exemplo. Resuma em duas ou três frases o que o projeto faz, como funciona e qual problema ele resolve.",
           "descricao": [
             "Texto de exemplo. Use este espaço para apresentar o projeto com mais detalhes: o objetivo, o princípio de funcionamento e como o circuito ou sistema foi organizado em blocos.",
@@ -117,7 +117,7 @@ window.MOSTRA = {
             "Integrante B (exemplo)"
           ],
           "orientador": "Professor(a) responsável (exemplo)",
-          "semestre": "",
+          "semestre": "2026.2",
           "resumo": "Texto de exemplo. Resuma em duas ou três frases o que o projeto faz, como funciona e qual problema ele resolve.",
           "descricao": [
             "Texto de exemplo. Use este espaço para apresentar o projeto com mais detalhes: o objetivo, o princípio de funcionamento e como o circuito ou sistema foi organizado em blocos.",
@@ -177,7 +177,7 @@ window.MOSTRA = {
             "Integrante D (exemplo)"
           ],
           "orientador": "Professor(a) responsável (exemplo)",
-          "semestre": "",
+          "semestre": "2026.2",
           "resumo": "Texto de exemplo. Resuma em duas ou três frases o que o projeto faz, como funciona e qual problema ele resolve.",
           "descricao": [
             "Texto de exemplo. Use este espaço para apresentar o projeto com mais detalhes: o objetivo, o princípio de funcionamento e como o circuito ou sistema foi organizado em blocos.",
@@ -242,65 +242,72 @@ window.MOSTRA = {
       "descricao": "Amplificadores, resposta em frequência, realimentação e circuitos com amplificadores operacionais.",
       "projetos": [
         {
-          "id": "ele2-exemplo-01",
-          "exemplo": true,
-          "titulo": "Projeto de exemplo 01",
+          "id": "ele2-estacao-meteorologica-lora",
+          "titulo": "Sistema de Monitoramento Meteorológico Remoto via LoRa",
           "alunos": [
-            "Integrante A (exemplo)",
-            "Integrante B (exemplo)",
-            "Integrante C (exemplo)"
+            "Sandra N. Machado de A. Oliveira",
+            "Yuli Oliveira da Guarda"
           ],
-          "orientador": "Professor(a) responsável (exemplo)",
-          "semestre": "",
-          "resumo": "Texto de exemplo. Resuma em duas ou três frases o que o projeto faz, como funciona e qual problema ele resolve.",
+          "orientador": "",
+          "semestre": "2026.2",
+          "resumo": "Estação meteorológica que mede chuva, nível do rio, vento, temperatura e umidade e transmite os dados por LoRa para uma dashboard em Node-RED, com alertas automáticos pelo Telegram.",
           "descricao": [
-            "Texto de exemplo. Use este espaço para apresentar o projeto com mais detalhes: o objetivo, o princípio de funcionamento e como o circuito ou sistema foi organizado em blocos.",
-            "Descreva também as etapas de desenvolvimento — estudo teórico, simulação, montagem, testes e medições — e os principais resultados obtidos, comparando-os com o que era esperado.",
-            "Por fim, registre as dificuldades encontradas, as melhorias possíveis e o que o grupo aprendeu com o trabalho."
+            "Projeto iniciado na disciplina de Eletrônica I e aprimorado em Eletrônica II. Desenvolvido inicialmente como um pluviômetro, foi depois expandido para uma estação meteorológica multifuncional. O protótipo tem estrutura impressa em PETG e integra sensores de precipitação, nível fluvial (ultrassônico), velocidade do vento (anemômetro), temperatura e umidade do ar (DHT22).",
+            "O sistema utiliza dois módulos ESP32 LoRaWAN: o primeiro coleta os dados dos sensores e os transmite via rádio LoRa; o segundo recebe essas informações e as encaminha, por Wi-Fi, para uma dashboard desenvolvida no Node-RED. A plataforma permite acompanhar os dados em tempo real e envia notificações automáticas pelo Telegram, incluindo alertas de possíveis situações de risco.",
+            "O objetivo é contribuir para o monitoramento de áreas vulneráveis de Porto Velho–RO, especialmente regiões sujeitas a alagamentos e à elevação do nível do Rio Madeira, auxiliando na prevenção e no acompanhamento de eventos ambientais."
           ],
           "fotos": [
             {
-              "src": "assets/img/exemplos/exemplo-2.svg",
-              "legenda": "Vista geral do protótipo (exemplo)"
+              "src": "assets/img/projetos/ele2-estacao-meteorologica-lora/sanyu1.jpg",
+              "legenda": ""
             },
             {
-              "src": "assets/img/exemplos/exemplo-3.svg",
-              "legenda": "Detalhe da montagem (exemplo)"
+              "src": "assets/img/projetos/ele2-estacao-meteorologica-lora/sanyu2.jpg",
+              "legenda": ""
             },
             {
-              "src": "assets/img/exemplos/exemplo-4.svg",
-              "legenda": "Teste em bancada (exemplo)"
+              "src": "assets/img/projetos/ele2-estacao-meteorologica-lora/sanyu3.jpg",
+              "legenda": ""
             }
           ],
           "tags": [
-            "Amp. operacional",
-            "Filtros",
-            "Realimentação"
+            "LoRa",
+            "ESP32",
+            "Node-RED",
+            "Telegram"
           ],
           "tecnico": [
             {
-              "rotulo": "Componentes principais",
+              "rotulo": "Microcontroladores",
               "valor": [
-                "Ex.: amplificadores operacionais",
-                "Ex.: transistores",
-                "Ex.: componentes passivos"
+                "ESP32 LoRaWAN transmissor (coleta dos sensores)",
+                "ESP32 LoRaWAN receptor (envio por Wi-Fi à dashboard)"
               ]
             },
             {
-              "rotulo": "Ferramentas e software",
+              "rotulo": "Sensores",
               "valor": [
-                "Ex.: simulador SPICE",
-                "Ex.: software de desenho de PCB",
-                "Ex.: gerador de funções"
+                "Precipitação (pluviômetro)",
+                "Nível fluvial (ultrassônico)",
+                "Velocidade do vento (anemômetro)",
+                "Temperatura e umidade do ar (DHT22)"
               ]
             },
             {
-              "rotulo": "Técnicas aplicadas",
-              "valor": "Ex.: análise de resposta em frequência"
+              "rotulo": "Comunicação",
+              "valor": "Rádio LoRa entre os módulos e Wi-Fi até a dashboard"
             },
             {
-              "rotulo": "Alimentação",
-              "valor": "Ex.: fonte simétrica ±12 V"
+              "rotulo": "Supervisório",
+              "valor": "Dashboard em Node-RED, com dados em tempo real e alertas pelo Telegram"
+            },
+            {
+              "rotulo": "Estrutura",
+              "valor": "Impressa em 3D, em PETG"
+            },
+            {
+              "rotulo": "Aplicação",
+              "valor": "Monitoramento de áreas sujeitas a alagamentos e à cheia do Rio Madeira, em Porto Velho–RO"
             }
           ],
           "links": []
@@ -314,7 +321,7 @@ window.MOSTRA = {
             "Integrante B (exemplo)"
           ],
           "orientador": "Professor(a) responsável (exemplo)",
-          "semestre": "",
+          "semestre": "2026.2",
           "resumo": "Texto de exemplo. Resuma em duas ou três frases o que o projeto faz, como funciona e qual problema ele resolve.",
           "descricao": [
             "Texto de exemplo. Use este espaço para apresentar o projeto com mais detalhes: o objetivo, o princípio de funcionamento e como o circuito ou sistema foi organizado em blocos.",
@@ -375,7 +382,7 @@ window.MOSTRA = {
             "Integrante D (exemplo)"
           ],
           "orientador": "Professor(a) responsável (exemplo)",
-          "semestre": "",
+          "semestre": "2026.2",
           "resumo": "Texto de exemplo. Resuma em duas ou três frases o que o projeto faz, como funciona e qual problema ele resolve.",
           "descricao": [
             "Texto de exemplo. Use este espaço para apresentar o projeto com mais detalhes: o objetivo, o princípio de funcionamento e como o circuito ou sistema foi organizado em blocos.",
@@ -443,7 +450,7 @@ window.MOSTRA = {
             "Integrante C (exemplo)"
           ],
           "orientador": "Professor(a) responsável (exemplo)",
-          "semestre": "",
+          "semestre": "2026.2",
           "resumo": "Texto de exemplo. Resuma em duas ou três frases o que o projeto faz, como funciona e qual problema ele resolve.",
           "descricao": [
             "Texto de exemplo. Use este espaço para apresentar o projeto com mais detalhes: o objetivo, o princípio de funcionamento e como o circuito ou sistema foi organizado em blocos.",
@@ -506,7 +513,7 @@ window.MOSTRA = {
             "Integrante C (exemplo)"
           ],
           "orientador": "Professor(a) responsável (exemplo)",
-          "semestre": "",
+          "semestre": "2026.2",
           "resumo": "Texto de exemplo. Resuma em duas ou três frases o que o projeto faz, como funciona e qual problema ele resolve.",
           "descricao": [
             "Texto de exemplo. Use este espaço para apresentar o projeto com mais detalhes: o objetivo, o princípio de funcionamento e como o circuito ou sistema foi organizado em blocos.",
@@ -568,7 +575,7 @@ window.MOSTRA = {
             "Integrante B (exemplo)"
           ],
           "orientador": "Professor(a) responsável (exemplo)",
-          "semestre": "",
+          "semestre": "2026.2",
           "resumo": "Texto de exemplo. Resuma em duas ou três frases o que o projeto faz, como funciona e qual problema ele resolve.",
           "descricao": [
             "Texto de exemplo. Use este espaço para apresentar o projeto com mais detalhes: o objetivo, o princípio de funcionamento e como o circuito ou sistema foi organizado em blocos.",
@@ -628,7 +635,7 @@ window.MOSTRA = {
             "Integrante D (exemplo)"
           ],
           "orientador": "Professor(a) responsável (exemplo)",
-          "semestre": "",
+          "semestre": "2026.2",
           "resumo": "Texto de exemplo. Resuma em duas ou três frases o que o projeto faz, como funciona e qual problema ele resolve.",
           "descricao": [
             "Texto de exemplo. Use este espaço para apresentar o projeto com mais detalhes: o objetivo, o princípio de funcionamento e como o circuito ou sistema foi organizado em blocos.",
@@ -699,7 +706,7 @@ window.MOSTRA = {
             "Jean Petter Justiniano Leal"
           ],
           "orientador": "",
-          "semestre": "",
+          "semestre": "2026.2",
           "resumo": "Protótipo de rastreador solar de dois eixos controlado por ESP32, com telemetria IoT em tempo real. Em campo, gerou o dobro da energia de um painel fotovoltaico fixo.",
           "descricao": [
             "Protótipo de rastreador solar automatizado de dois eixos — azimute (360°) e elevação — controlado por um ESP32 em arquitetura dual-core e equipado com sensores ópticos BPW34.",
@@ -708,12 +715,16 @@ window.MOSTRA = {
           ],
           "fotos": [
             {
-              "src": "assets/img/projetos/smp-rastreador-solar/jean1.jpg",
+              "src": "assets/img/projetos/smp-rastreador-solar/capa.jpg",
               "legenda": "Vista geral do rastreador"
             },
             {
-              "src": "assets/img/projetos/smp-rastreador-solar/jean2.jpg",
-              "legenda": "Rastreador solar"
+              "src": "assets/img/projetos/smp-rastreador-solar/foto2.jpg",
+              "legenda": "Detalhe da montagem"
+            },
+            {
+              "src": "assets/img/projetos/smp-rastreador-solar/foto3.jpg",
+              "legenda": "Teste em campo"
             }
           ],
           "tags": [
@@ -759,61 +770,89 @@ window.MOSTRA = {
           ]
         },
         {
-          "id": "smp-exemplo-02",
-          "exemplo": true,
-          "titulo": "Projeto de exemplo 02",
+          "id": "smp-monitor-termico",
+          "titulo": "Monitor Térmico de Máquinas em Data Centers: medição infravermelha sem contato, alarme local e alertas remotos",
           "alunos": [
-            "Integrante A (exemplo)",
-            "Integrante B (exemplo)"
+            "Vitor Lima Calzolari"
           ],
-          "orientador": "Professor(a) responsável (exemplo)",
-          "semestre": "",
-          "resumo": "Texto de exemplo. Resuma em duas ou três frases o que o projeto faz, como funciona e qual problema ele resolve.",
+          "orientador": "",
+          "semestre": "2026.2",
+          "resumo": "Monitor de temperatura inspirado no gerenciamento térmico de data centers: mede sem contato com um sensor infravermelho, aciona alarme local e envia alertas pelo Telegram, com histórico em banco de dados.",
           "descricao": [
-            "Texto de exemplo. Use este espaço para apresentar o projeto com mais detalhes: o objetivo, o princípio de funcionamento e como o circuito ou sistema foi organizado em blocos.",
-            "Descreva também as etapas de desenvolvimento — estudo teórico, simulação, montagem, testes e medições — e os principais resultados obtidos, comparando-os com o que era esperado.",
-            "Por fim, registre as dificuldades encontradas, as melhorias possíveis e o que o grupo aprendeu com o trabalho."
+            "Inspirado no gerenciamento térmico de data centers, em que o que importa é o ponto quente de cada máquina e não a média da sala, o projeto mede a temperatura de superfície sem contato com o sensor infravermelho TMP006, controlado por um ESP32.",
+            "A leitura passa por média móvel de cinco amostras e é classificada em quatro níveis — abaixo do recomendado, estável, acima e muito acima —, com limites de 18, 30 e 35 °C e histerese de 0,5 °C, tomando como referência a faixa recomendada pela ASHRAE. No local, um LCD 16x2 mostra a temperatura e o estado, um LED pisca ou fica aceso conforme a gravidade e três buzzers soam com intensidade crescente: um bipe a cada 5 s acima do limite e alarme contínuo no nível crítico. Um botão tratado por interrupção silencia o alarme por 15 s.",
+            "O firmware usa tarefas do FreeRTOS distribuídas nos dois núcleos do ESP32, conecta-se ao Wi-Fi e envia alertas pelo Telegram quando a temperatura atinge o nível crítico. Um servidor em Python coleta as leituras pela API HTTP do ESP32, guarda o histórico em um banco SQLite e oferece um painel web com gráficos por período, além de comandos de consulta pelo Telegram.",
+            "O protótipo começou com uma arquitetura híbrida, com um PIC16F877A cuidando do alarme local e o ESP32 da comunicação, e evoluiu para uma versão somente com o ESP32. O conjunto foi montado em placas perfuradas, dentro de um gabinete modelado no Autodesk Fusion e impresso em 3D. Como próxima etapa, está prevista a calibração do sensor com uma câmera termográfica como referência."
           ],
           "fotos": [
             {
-              "src": "assets/img/exemplos/exemplo-2.svg",
-              "legenda": "Vista geral do protótipo (exemplo)"
+              "src": "assets/img/projetos/smp-monitor-termico/calzolari1.jpg",
+              "legenda": ""
             },
             {
-              "src": "assets/img/exemplos/exemplo-3.svg",
-              "legenda": "Detalhe da montagem (exemplo)"
+              "src": "assets/img/projetos/smp-monitor-termico/calzolari3.jpg",
+              "legenda": ""
+            },
+            {
+              "src": "assets/img/projetos/smp-monitor-termico/calzolari4.jpg",
+              "legenda": ""
+            },
+            {
+              "src": "assets/img/projetos/smp-monitor-termico/calzolari5.jpg",
+              "legenda": ""
             }
           ],
           "tags": [
-            "Sensores",
-            "UART",
-            "Firmware em C"
+            "ESP32",
+            "TMP006",
+            "FreeRTOS",
+            "Telegram"
           ],
           "tecnico": [
             {
               "rotulo": "Microcontrolador",
-              "valor": "Ex.: modelo e família do microcontrolador"
+              "valor": "ESP32 DevKit V1, com tarefas FreeRTOS nos dois núcleos"
             },
             {
-              "rotulo": "Periféricos e sensores",
+              "rotulo": "Sensor",
+              "valor": "TMP006, infravermelho, sem contato (I²C)"
+            },
+            {
+              "rotulo": "Níveis de temperatura",
+              "valor": "Limites de 18, 30 e 35 °C, histerese de 0,5 °C e média móvel de 5 amostras"
+            },
+            {
+              "rotulo": "Alarme local",
               "valor": [
-                "Ex.: conversor A/D",
-                "Ex.: timers e PWM",
-                "Ex.: comunicação serial",
-                "Ex.: sensores e display"
+                "LCD 16x2 com módulo I²C",
+                "LED de estado",
+                "3 buzzers acionados por transistores BC337",
+                "Botão por interrupção (silencia por 15 s)"
               ]
             },
             {
-              "rotulo": "Ferramentas e software",
+              "rotulo": "Comunicação",
               "valor": [
-                "Ex.: IDE e compilador",
-                "Ex.: simulador",
-                "Ex.: gravador/programador"
+                "Wi-Fi e API HTTP no ESP32",
+                "Alertas e consultas pelo Telegram"
               ]
             },
             {
-              "rotulo": "Linguagem",
-              "valor": "Ex.: C ou Assembly"
+              "rotulo": "Supervisório",
+              "valor": "Servidor em Python com banco SQLite e painel web com gráficos por período"
+            },
+            {
+              "rotulo": "Montagem",
+              "valor": "Placas perfuradas e gabinete impresso em 3D, modelado no Autodesk Fusion"
+            },
+            {
+              "rotulo": "Ferramentas",
+              "valor": [
+                "Arduino IDE",
+                "Proteus 8",
+                "MPLAB (versão com PIC16F877A)",
+                "Autodesk Fusion e PrusaSlicer"
+              ]
             }
           ],
           "links": []
@@ -829,7 +868,7 @@ window.MOSTRA = {
             "Integrante D (exemplo)"
           ],
           "orientador": "Professor(a) responsável (exemplo)",
-          "semestre": "",
+          "semestre": "2026.2",
           "resumo": "Texto de exemplo. Resuma em duas ou três frases o que o projeto faz, como funciona e qual problema ele resolve.",
           "descricao": [
             "Texto de exemplo. Use este espaço para apresentar o projeto com mais detalhes: o objetivo, o princípio de funcionamento e como o circuito ou sistema foi organizado em blocos.",
@@ -898,7 +937,7 @@ window.MOSTRA = {
             "Integrante C (exemplo)"
           ],
           "orientador": "Professor(a) responsável (exemplo)",
-          "semestre": "",
+          "semestre": "2026.2",
           "resumo": "Texto de exemplo. Resuma em duas ou três frases o que o projeto faz, como funciona e qual problema ele resolve.",
           "descricao": [
             "Texto de exemplo. Use este espaço para apresentar o projeto com mais detalhes: o objetivo, o princípio de funcionamento e como o circuito ou sistema foi organizado em blocos.",
