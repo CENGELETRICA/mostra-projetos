@@ -118,7 +118,7 @@
         t.tabIndex = on ? 0 : -1;
         if (on) {
           panel.setAttribute('aria-labelledby', t.id);
-          t.scrollIntoView({ block: 'nearest', inline: 'nearest', behavior: first || reduced() ? 'auto' : 'smooth' });
+          tabs.scrollTo({ left: t.offsetLeft - (tabs.clientWidth - t.offsetWidth) / 2, behavior: first || reduced() ? 'auto' : 'smooth' });
         }
       });
       moveInd();
