@@ -36,7 +36,7 @@ window.MOSTRA = {
     "subtitulo": "Engenharia Elétrica",
     "descricao": "Um espaço que reúne projetos desenvolvidos por estudantes nas disciplinas do curso — dos primeiros circuitos com semicondutores aos sistemas embarcados com microcontroladores.",
     "curso": "Curso de Engenharia Elétrica",
-    "instituicao": "Fundação Universidade Federal de Rondônia",
+    "instituicao": "Nome da instituição",
     "rodape": "Site informativo e sem fins comerciais. Os créditos de cada projeto pertencem aos seus integrantes."
   },
   "disciplinas": [
@@ -693,69 +693,74 @@ window.MOSTRA = {
       "descricao": "Arquitetura e programação de microcontroladores, periféricos internos e integração com sensores e interfaces.",
       "projetos": [
         {
-          "id": "smp-exemplo-01",
-          "exemplo": true,
-          "titulo": "Projeto de exemplo 01",
+          "id": "smp-rastreador-solar",
+          "titulo": "Rastreador Solar Automatizado",
           "alunos": [
-            "Integrante A (exemplo)",
-            "Integrante B (exemplo)",
-            "Integrante C (exemplo)"
+            "Jean Petter Justiniano Leal"
           ],
-          "orientador": "Professor(a) responsável (exemplo)",
+          "orientador": "",
           "semestre": "",
-          "resumo": "Texto de exemplo. Resuma em duas ou três frases o que o projeto faz, como funciona e qual problema ele resolve.",
+          "resumo": "Protótipo de rastreador solar de dois eixos controlado por ESP32, com telemetria IoT em tempo real. Em campo, gerou o dobro da energia de um painel fotovoltaico fixo.",
           "descricao": [
-            "Texto de exemplo. Use este espaço para apresentar o projeto com mais detalhes: o objetivo, o princípio de funcionamento e como o circuito ou sistema foi organizado em blocos.",
-            "Descreva também as etapas de desenvolvimento — estudo teórico, simulação, montagem, testes e medições — e os principais resultados obtidos, comparando-os com o que era esperado.",
-            "Por fim, registre as dificuldades encontradas, as melhorias possíveis e o que o grupo aprendeu com o trabalho."
+            "Protótipo de rastreador solar automatizado de dois eixos — azimute (360°) e elevação — controlado por um ESP32 em arquitetura dual-core e equipado com sensores ópticos BPW34.",
+            "O sistema conta com proteção mecânica inteligente por meio do giroscópio MPU6050, alimentação autônoma por bateria e telemetria IoT em tempo real, com gráficos dinâmicos na nuvem.",
+            "Validado experimentalmente em campo, o rastreador dobrou a energia elétrica gerada na mesma janela de medição, em comparação a um painel fotovoltaico estacionário."
           ],
           "fotos": [
             {
-              "src": "assets/img/exemplos/exemplo-7.svg",
-              "legenda": "Vista geral do protótipo (exemplo)"
+              "src": "assets/img/projetos/smp-rastreador-solar/capa.jpg",
+              "legenda": "Vista geral do rastreador"
             },
             {
-              "src": "assets/img/exemplos/exemplo-8.svg",
-              "legenda": "Detalhe da montagem (exemplo)"
+              "src": "assets/img/projetos/smp-rastreador-solar/foto2.jpg",
+              "legenda": "Detalhe da montagem"
             },
             {
-              "src": "assets/img/exemplos/exemplo-1.svg",
-              "legenda": "Teste em bancada (exemplo)"
+              "src": "assets/img/projetos/smp-rastreador-solar/foto3.jpg",
+              "legenda": "Teste em campo"
             }
           ],
           "tags": [
-            "Microcontrolador",
-            "Sensores",
-            "UART"
+            "ESP32",
+            "Rastreamento solar",
+            "IoT",
+            "MPU6050"
           ],
           "tecnico": [
             {
               "rotulo": "Microcontrolador",
-              "valor": "Ex.: modelo e família do microcontrolador"
+              "valor": "ESP32 (arquitetura dual-core)"
             },
             {
-              "rotulo": "Periféricos e sensores",
+              "rotulo": "Sensores",
               "valor": [
-                "Ex.: conversor A/D",
-                "Ex.: timers e PWM",
-                "Ex.: comunicação serial",
-                "Ex.: sensores e display"
+                "Sensores ópticos BPW34",
+                "Giroscópio MPU6050 (proteção mecânica)"
               ]
             },
             {
-              "rotulo": "Ferramentas e software",
-              "valor": [
-                "Ex.: IDE e compilador",
-                "Ex.: simulador",
-                "Ex.: gravador/programador"
-              ]
+              "rotulo": "Movimento",
+              "valor": "Dois eixos: azimute 360° e elevação"
             },
             {
-              "rotulo": "Linguagem",
-              "valor": "Ex.: C ou Assembly"
+              "rotulo": "Alimentação",
+              "valor": "Autônoma, por bateria"
+            },
+            {
+              "rotulo": "Telemetria",
+              "valor": "IoT em tempo real, com gráficos dinâmicos na nuvem"
+            },
+            {
+              "rotulo": "Resultado",
+              "valor": "O dobro da energia gerada por um painel fixo na mesma janela de medição"
             }
           ],
-          "links": []
+          "links": [
+            {
+              "rotulo": "Site do projeto",
+              "url": "https://6b05f6931ce36f02a7111a6c--mellow-douhua-36eb0b.netlify.app/"
+            }
+          ]
         },
         {
           "id": "smp-exemplo-02",
