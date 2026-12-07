@@ -708,16 +708,12 @@ window.MOSTRA = {
           ],
           "fotos": [
             {
-              "src": "assets/img/projetos/smp-rastreador-solar/capa.jpg",
+              "src": "assets/img/projetos/smp-rastreador-solar/jean1.jpg",
               "legenda": "Vista geral do rastreador"
             },
             {
-              "src": "assets/img/projetos/smp-rastreador-solar/foto2.jpg",
-              "legenda": "Detalhe da montagem"
-            },
-            {
-              "src": "assets/img/projetos/smp-rastreador-solar/foto3.jpg",
-              "legenda": "Teste em campo"
+              "src": "assets/img/projetos/smp-rastreador-solar/jean2.jpg",
+              "legenda": "Rastreador solar"
             }
           ],
           "tags": [
