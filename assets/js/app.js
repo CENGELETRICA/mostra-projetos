@@ -210,6 +210,7 @@
     function renderModal(p) {
       const d = p._d;
       const alunos = list(p.alunos);
+      const prof = p.professor || p.orientador || '';
       const desc = list(p.descricao).length ? list(p.descricao) : list(p.resumo);
       const tec = list(p.tecnico).filter(t => t && t.rotulo);
       const tags = list(p.tags);
@@ -254,10 +255,11 @@
             <section>
               <h3>Integrantes</h3>
               ${alunos.length ? `<ul class="people">${alunos.map(a => `<li><span class="avatar" aria-hidden="true">${esc(iniciais(a))}</span>${esc(a)}</li>`).join('')}</ul>` : '<p class="foot-s">Não informado.</p>'}
-              ${p.orientador || p.semestre ? `<dl class="meta">
-                ${p.orientador ? `<dt>Orientação</dt><dd>${esc(p.orientador)}</dd>` : ''}
+              <dl class="meta">
+                ${prof ? `<dt>Professor Ministrador da Disciplina</dt><dd>${esc(prof)}</dd>` : ''}
+                <dt>Disciplina</dt><dd>${esc(d.nome)}</dd>
                 ${p.semestre ? `<dt>Semestre</dt><dd>${esc(p.semestre)}</dd>` : ''}
-                <dt>Disciplina</dt><dd>${esc(d.nome)}</dd></dl>` : ''}
+              </dl>
             </section>
             ${tec.length ? `<section>
               <h3>Detalhes técnicos</h3>

@@ -15,7 +15,7 @@
                   quando o projeto for real.
      titulo       (obrigatório) nome do projeto
      alunos       lista com os nomes dos integrantes
-     orientador   professor(a) responsável (opcional)
+     professor    professor ministrador da disciplina (opcional)
      semestre     ex.: "2026.2" (opcional)
      resumo       2–3 frases exibidas no card
      descricao    lista de parágrafos exibidos nos detalhes
@@ -54,7 +54,7 @@ window.MOSTRA = {
             "Integrante B (exemplo)",
             "Integrante C (exemplo)"
           ],
-          "orientador": "Professor(a) responsável (exemplo)",
+          "professor": "Professor(a) responsável (exemplo)",
           "semestre": "2026.2",
           "resumo": "Texto de exemplo. Resuma em duas ou três frases o que o projeto faz, como funciona e qual problema ele resolve.",
           "descricao": [
@@ -116,7 +116,7 @@ window.MOSTRA = {
             "Integrante A (exemplo)",
             "Integrante B (exemplo)"
           ],
-          "orientador": "Professor(a) responsável (exemplo)",
+          "professor": "Professor(a) responsável (exemplo)",
           "semestre": "2026.2",
           "resumo": "Texto de exemplo. Resuma em duas ou três frases o que o projeto faz, como funciona e qual problema ele resolve.",
           "descricao": [
@@ -176,7 +176,7 @@ window.MOSTRA = {
             "Integrante C (exemplo)",
             "Integrante D (exemplo)"
           ],
-          "orientador": "Professor(a) responsável (exemplo)",
+          "professor": "Professor(a) responsável (exemplo)",
           "semestre": "2026.2",
           "resumo": "Texto de exemplo. Resuma em duas ou três frases o que o projeto faz, como funciona e qual problema ele resolve.",
           "descricao": [
@@ -248,7 +248,7 @@ window.MOSTRA = {
             "Sandra N. Machado de A. Oliveira",
             "Yuli Oliveira da Guarda"
           ],
-          "orientador": "",
+          "professor": "Drº Eng. Ciro Egoavil",
           "semestre": "2026.2",
           "resumo": "Estação meteorológica que mede chuva, nível do rio, vento, temperatura e umidade e transmite os dados por LoRa para uma dashboard em Node-RED, com alertas automáticos pelo Telegram.",
           "descricao": [
@@ -313,185 +313,242 @@ window.MOSTRA = {
           "links": []
         },
         {
-          "id": "ele2-exemplo-02",
-          "exemplo": true,
-          "titulo": "Projeto de exemplo 02",
+          "id": "ele2-bateria-midi",
+          "titulo": "Controlador MIDI: Bateria Eletrônica",
           "alunos": [
-            "Integrante A (exemplo)",
-            "Integrante B (exemplo)"
+            "Bruno Henrique Fermino da Mota",
+            "Sarah Letícia de Souza Marques"
           ],
-          "orientador": "Professor(a) responsável (exemplo)",
+          "professor": "Drº Eng. Ciro Egoavil",
           "semestre": "2026.2",
-          "resumo": "Texto de exemplo. Resuma em duas ou três frases o que o projeto faz, como funciona e qual problema ele resolve.",
+          "resumo": "Bateria eletrônica controladora MIDI baseada em Arduino Mega, com sensores piezoelétricos em estruturas impressas em 3D, que aciona os timbres do instrumento virtual Addictive Drums 2.",
           "descricao": [
-            "Texto de exemplo. Use este espaço para apresentar o projeto com mais detalhes: o objetivo, o princípio de funcionamento e como o circuito ou sistema foi organizado em blocos.",
-            "Descreva também as etapas de desenvolvimento — estudo teórico, simulação, montagem, testes e medições — e os principais resultados obtidos, comparando-os com o que era esperado.",
-            "Por fim, registre as dificuldades encontradas, as melhorias possíveis e o que o grupo aprendeu com o trabalho."
+            "O projeto consiste no desenvolvimento de uma bateria eletrônica controladora MIDI, utilizando um Arduino Mega como unidade central para a aquisição dos sinais dos sensores e acionamento dos timbres do instrumento virtual VSTi Addictive Drums 2.",
+            "Para captar a intensidade e a dinâmica das batidas nos tambores e pratos, o sistema utiliza discos piezoelétricos instalados em estruturas fabricadas por impressão 3D, com a combinação de diferentes materiais, como PLA, PETG e ABS, selecionados conforme os requisitos de precisão, resistência mecânica e absorção de impactos.",
+            "O circuito de condicionamento e proteção das entradas analógicas utiliza resistores de 1 MΩ e 100 kΩ, além de diodos Zener, proporcionando o tratamento dos sinais elétricos e a proteção contra picos de tensão. Adicionalmente, um sensor de proximidade com LED infravermelho permite detectar movimentos contínuos sem contato direto, possibilitando o reconhecimento do acionamento e da abertura do chimbal.",
+            "O sistema converte os sinais físicos das batidas em mensagens MIDI, incluindo notas e comandos Control Change, com resposta dinâmica de velocity. Dessa forma, o projeto integra instrumentação eletrônica, programação embarcada, fabricação digital e processamento de sinais, possibilitando a utilização de uma bateria física como controladora de instrumentos virtuais."
           ],
           "fotos": [
             {
-              "src": "assets/img/exemplos/exemplo-5.svg",
-              "legenda": "Vista geral do protótipo (exemplo)"
+              "src": "assets/img/projetos/ele2-bateria-midi/bru1.jpg",
+              "legenda": ""
             },
             {
-              "src": "assets/img/exemplos/exemplo-6.svg",
-              "legenda": "Detalhe da montagem (exemplo)"
+              "src": "assets/img/projetos/ele2-bateria-midi/bru2.jpg",
+              "legenda": ""
+            },
+            {
+              "src": "assets/img/projetos/ele2-bateria-midi/bru3.jpg",
+              "legenda": ""
             }
           ],
           "tags": [
-            "Filtros",
-            "Realimentação",
-            "PCB"
+            "Arduino Mega",
+            "MIDI",
+            "Sensores piezoelétricos",
+            "Impressão 3D"
           ],
           "tecnico": [
             {
-              "rotulo": "Componentes principais",
+              "rotulo": "Microcontrolador",
+              "valor": "Arduino Mega"
+            },
+            {
+              "rotulo": "Sensores",
               "valor": [
-                "Ex.: amplificadores operacionais",
-                "Ex.: transistores",
-                "Ex.: componentes passivos"
+                "Discos piezoelétricos nos tambores e pratos",
+                "Sensor de proximidade com LED infravermelho (acionamento e abertura do chimbal)"
               ]
             },
             {
-              "rotulo": "Ferramentas e software",
+              "rotulo": "Condicionamento e proteção",
               "valor": [
-                "Ex.: simulador SPICE",
-                "Ex.: software de desenho de PCB",
-                "Ex.: gerador de funções"
+                "Resistores de 1 MΩ e 100 kΩ",
+                "Diodos Zener contra picos de tensão"
               ]
             },
             {
-              "rotulo": "Técnicas aplicadas",
-              "valor": "Ex.: análise de resposta em frequência"
+              "rotulo": "Protocolo",
+              "valor": "MIDI: notas e comandos Control Change, com resposta dinâmica de velocity"
             },
             {
-              "rotulo": "Alimentação",
-              "valor": "Ex.: fonte simétrica ±12 V"
+              "rotulo": "Instrumento virtual",
+              "valor": "VSTi Addictive Drums 2"
+            },
+            {
+              "rotulo": "Estrutura",
+              "valor": "Impressa em 3D, em PLA, PETG e ABS"
+            }
+          ],
+          "links": [
+            {
+              "rotulo": "Site do projeto",
+              "url": "https://sbrdrum.htmly.com.br/"
+            }
+          ]
+        },
+        {
+          "id": "ele2-detector-gases-silos",
+          "titulo": "Detector Inteligente de Gases para Silos Agrícolas com Monitoramento IoT",
+          "alunos": [
+            "Frederico Holanda",
+            "Natã Galvão",
+            "Sara Lima"
+          ],
+          "professor": "Drº Eng. Ciro Egoavil",
+          "semestre": "2026.2",
+          "resumo": "Protótipo de monitoramento ambiental para silos agrícolas com ESP32 e sensor MQ-2, que detecta gases e fumaça, aciona alertas e ventoinha e envia notificações ao celular pela plataforma Blynk.",
+          "descricao": [
+            "Desenvolvido na disciplina de Eletrônica II do curso de Engenharia Elétrica da Universidade Federal de Rondônia (UNIR), o projeto apresenta um protótipo experimental voltado ao monitoramento ambiental em silos agrícolas.",
+            "O sistema utiliza o microcontrolador ESP32 integrado ao sensor MQ-2 para detecção de gases e fumaça, além de sensores para monitoramento de temperatura e umidade. A solução conta com alertas visuais e sonoros, acionamento automático de uma ventoinha e acompanhamento remoto por meio da plataforma Blynk, que permite visualizar as informações e receber notificações diretamente pelo celular.",
+            "O projeto integra conceitos de eletrônica, sistemas embarcados, automação, impressão 3D e Internet das Coisas (IoT), explorando soluções tecnológicas de baixo custo para o monitoramento de condições ambientais e a identificação de possíveis situações de risco em ambientes de armazenamento agrícola."
+          ],
+          "fotos": [
+            {
+              "src": "assets/img/projetos/ele2-detector-gases-silos/nat1.jpg",
+              "legenda": ""
+            },
+            {
+              "src": "assets/img/projetos/ele2-detector-gases-silos/nat2.jpg",
+              "legenda": ""
+            },
+            {
+              "src": "assets/img/projetos/ele2-detector-gases-silos/nat3.jpg",
+              "legenda": ""
+            },
+            {
+              "src": "assets/img/projetos/ele2-detector-gases-silos/nat4.jpg",
+              "legenda": ""
+            },
+            {
+              "src": "assets/img/projetos/ele2-detector-gases-silos/nat5.jpg",
+              "legenda": ""
+            }
+          ],
+          "tags": [
+            "ESP32",
+            "MQ-2",
+            "Blynk",
+            "IoT"
+          ],
+          "tecnico": [
+            {
+              "rotulo": "Microcontrolador",
+              "valor": "ESP32"
+            },
+            {
+              "rotulo": "Sensores",
+              "valor": [
+                "MQ-2 (detecção de gases e fumaça)",
+                "Sensores de temperatura e umidade"
+              ]
+            },
+            {
+              "rotulo": "Atuação e alertas",
+              "valor": [
+                "Alertas visuais e sonoros",
+                "Acionamento automático de ventoinha"
+              ]
+            },
+            {
+              "rotulo": "Monitoramento remoto",
+              "valor": "Plataforma Blynk, com visualização dos dados e notificações no celular"
+            },
+            {
+              "rotulo": "Áreas integradas",
+              "valor": [
+                "Eletrônica",
+                "Sistemas embarcados",
+                "Automação",
+                "Impressão 3D",
+                "Internet das Coisas (IoT)"
+              ]
             }
           ],
           "links": []
         },
         {
-          "id": "ele2-exemplo-03",
-          "exemplo": true,
-          "titulo": "Projeto de exemplo 03",
+          "id": "ele2-condicionador-eolico",
+          "titulo": "Condicionador de Sinal Isolado para Sensoriamento de Tensão e Parâmetros Eólicos em Aerogeradores de Baixa Potência",
           "alunos": [
-            "Integrante A (exemplo)",
-            "Integrante B (exemplo)",
-            "Integrante C (exemplo)",
-            "Integrante D (exemplo)"
+            "Aline S. Alves",
+            "Bruna E. S. Ramos",
+            "Ingrid M. Alves"
           ],
-          "orientador": "Professor(a) responsável (exemplo)",
+          "professor": "Drº Eng. Ciro Egoavil",
           "semestre": "2026.2",
-          "resumo": "Texto de exemplo. Resuma em duas ou três frases o que o projeto faz, como funciona e qual problema ele resolve.",
+          "resumo": "Estação compacta e de baixo custo para aerogeradores de pequeno porte: mede tensão alternada, velocidade e direção do vento com ESP32 e envia relatórios e alertas pelo WhatsApp.",
           "descricao": [
-            "Texto de exemplo. Use este espaço para apresentar o projeto com mais detalhes: o objetivo, o princípio de funcionamento e como o circuito ou sistema foi organizado em blocos.",
-            "Descreva também as etapas de desenvolvimento — estudo teórico, simulação, montagem, testes e medições — e os principais resultados obtidos, comparando-os com o que era esperado.",
-            "Por fim, registre as dificuldades encontradas, as melhorias possíveis e o que o grupo aprendeu com o trabalho."
+            "O projeto Condicionador de Sinal Isolado para Sensoriamento de Tensão e Parâmetros Eólicos em Aerogeradores de Baixa Potência, desenvolvido na disciplina de Eletrônica II da Universidade Federal de Rondônia (UNIR), apresenta uma solução integrada e de baixo custo para monitoramento elétrico e ambiental em sistemas de microgeração eólica.",
+            "A arquitetura reúne o sensoriamento de tensão alternada por meio do módulo ZMPT101B, adaptado para operar em baixas e variáveis frequências (2 Hz a 400 Hz) e tensões de até 48 V RMS, juntamente com a medição da velocidade do vento por anemômetro com motor DC e da direção por meio de uma biruta potenciométrica.",
+            "Os sinais passam por circuitos de condicionamento analógico, envolvendo filtros RC, amplificação e ajuste de nível com amplificador operacional LM358, divisor resistivo na saída e proteção de entrada. O sistema utiliza diretamente as alimentações e referências disponíveis no módulo ESP32-DEVKIT-V1.",
+            "Na construção do protótipo, o anemômetro de conchas, a biruta, os suportes estruturais e as caixas de proteção foram fabricados por impressão 3D. O conjunto abriga uma placa de circuito impresso com o ESP32, componentes analógicos e interface com display LCD I2C.",
+            "O firmware, desenvolvido em C/C++, realiza leituras analógicas em 12 bits, com filtragem por média de 50 amostras, tara inicial automática e conversão dos dados para km/h, m/s e pontos cardeais (Norte, Leste, Sul e Oeste). Além disso, possui conectividade Wi-Fi integrada à API CallMeBot, permitindo o envio de relatórios e alertas pelo WhatsApp.",
+            "O projeto demonstra a aplicação de instrumentação eletrônica, condicionamento de sinais, sistemas embarcados e telemetria no desenvolvimento de uma estação compacta para acompanhamento local e remoto de aerogeradores de pequeno porte."
           ],
           "fotos": [
             {
-              "src": "assets/img/exemplos/exemplo-8.svg",
-              "legenda": "Vista geral do protótipo (exemplo)"
+              "src": "assets/img/projetos/ele2-condicionador-eolico/meninas1.jpg",
+              "legenda": ""
             },
             {
-              "src": "assets/img/exemplos/exemplo-1.svg",
-              "legenda": "Detalhe da montagem (exemplo)"
+              "src": "assets/img/projetos/ele2-condicionador-eolico/meninas2.jpg",
+              "legenda": ""
             },
             {
-              "src": "assets/img/exemplos/exemplo-2.svg",
-              "legenda": "Teste em bancada (exemplo)"
-            },
-            {
-              "src": "assets/img/exemplos/exemplo-3.svg",
-              "legenda": "Resultado da medição (exemplo)"
+              "src": "assets/img/projetos/ele2-condicionador-eolico/menina3.jpg",
+              "legenda": ""
             }
           ],
           "tags": [
-            "Amp. operacional",
-            "Filtros",
-            "Realimentação"
+            "ESP32",
+            "ZMPT101B",
+            "LM358",
+            "Energia eólica"
           ],
           "tecnico": [
             {
-              "rotulo": "Componentes principais",
+              "rotulo": "Microcontrolador",
+              "valor": "ESP32-DEVKIT-V1"
+            },
+            {
+              "rotulo": "Sensoriamento de tensão",
+              "valor": "Módulo ZMPT101B adaptado para 2 Hz a 400 Hz e tensões de até 48 V RMS"
+            },
+            {
+              "rotulo": "Parâmetros eólicos",
               "valor": [
-                "Ex.: amplificadores operacionais",
-                "Ex.: transistores",
-                "Ex.: componentes passivos"
+                "Velocidade do vento: anemômetro de conchas com motor DC",
+                "Direção do vento: biruta potenciométrica"
               ]
             },
             {
-              "rotulo": "Ferramentas e software",
+              "rotulo": "Condicionamento analógico",
               "valor": [
-                "Ex.: simulador SPICE",
-                "Ex.: software de desenho de PCB",
-                "Ex.: gerador de funções"
+                "Filtros RC",
+                "Amplificação e ajuste de nível com LM358",
+                "Divisor resistivo na saída",
+                "Proteção de entrada"
               ]
             },
             {
-              "rotulo": "Técnicas aplicadas",
-              "valor": "Ex.: análise de resposta em frequência"
-            },
-            {
-              "rotulo": "Alimentação",
-              "valor": "Ex.: fonte simétrica ±12 V"
-            }
-          ],
-          "links": []
-        },
-        {
-          "id": "ele2-exemplo-04",
-          "exemplo": true,
-          "titulo": "Projeto de exemplo 04",
-          "alunos": [
-            "Integrante A (exemplo)",
-            "Integrante B (exemplo)",
-            "Integrante C (exemplo)"
-          ],
-          "orientador": "Professor(a) responsável (exemplo)",
-          "semestre": "2026.2",
-          "resumo": "Texto de exemplo. Resuma em duas ou três frases o que o projeto faz, como funciona e qual problema ele resolve.",
-          "descricao": [
-            "Texto de exemplo. Use este espaço para apresentar o projeto com mais detalhes: o objetivo, o princípio de funcionamento e como o circuito ou sistema foi organizado em blocos.",
-            "Descreva também as etapas de desenvolvimento — estudo teórico, simulação, montagem, testes e medições — e os principais resultados obtidos, comparando-os com o que era esperado.",
-            "Por fim, registre as dificuldades encontradas, as melhorias possíveis e o que o grupo aprendeu com o trabalho."
-          ],
-          "fotos": [
-            {
-              "src": "assets/img/exemplos/exemplo-3.svg",
-              "legenda": "Vista geral do protótipo (exemplo)"
-            }
-          ],
-          "tags": [
-            "Filtros",
-            "Realimentação",
-            "PCB"
-          ],
-          "tecnico": [
-            {
-              "rotulo": "Componentes principais",
+              "rotulo": "Firmware",
               "valor": [
-                "Ex.: amplificadores operacionais",
-                "Ex.: transistores",
-                "Ex.: componentes passivos"
+                "C/C++, com leituras analógicas de 12 bits",
+                "Média de 50 amostras e tara inicial automática",
+                "Conversão para km/h, m/s e pontos cardeais"
               ]
             },
             {
-              "rotulo": "Ferramentas e software",
+              "rotulo": "Interface e telemetria",
               "valor": [
-                "Ex.: simulador SPICE",
-                "Ex.: software de desenho de PCB",
-                "Ex.: gerador de funções"
+                "Display LCD I2C",
+                "Wi-Fi com API CallMeBot: relatórios e alertas pelo WhatsApp"
               ]
             },
             {
-              "rotulo": "Técnicas aplicadas",
-              "valor": "Ex.: análise de resposta em frequência"
-            },
-            {
-              "rotulo": "Alimentação",
-              "valor": "Ex.: fonte simétrica ±12 V"
+              "rotulo": "Montagem",
+              "valor": "Placa de circuito impresso; anemômetro, biruta, suportes e caixas de proteção impressos em 3D"
             }
           ],
           "links": []
@@ -512,7 +569,7 @@ window.MOSTRA = {
             "Integrante B (exemplo)",
             "Integrante C (exemplo)"
           ],
-          "orientador": "Professor(a) responsável (exemplo)",
+          "professor": "Professor(a) responsável (exemplo)",
           "semestre": "2026.2",
           "resumo": "Texto de exemplo. Resuma em duas ou três frases o que o projeto faz, como funciona e qual problema ele resolve.",
           "descricao": [
@@ -574,7 +631,7 @@ window.MOSTRA = {
             "Integrante A (exemplo)",
             "Integrante B (exemplo)"
           ],
-          "orientador": "Professor(a) responsável (exemplo)",
+          "professor": "Professor(a) responsável (exemplo)",
           "semestre": "2026.2",
           "resumo": "Texto de exemplo. Resuma em duas ou três frases o que o projeto faz, como funciona e qual problema ele resolve.",
           "descricao": [
@@ -634,7 +691,7 @@ window.MOSTRA = {
             "Integrante C (exemplo)",
             "Integrante D (exemplo)"
           ],
-          "orientador": "Professor(a) responsável (exemplo)",
+          "professor": "Professor(a) responsável (exemplo)",
           "semestre": "2026.2",
           "resumo": "Texto de exemplo. Resuma em duas ou três frases o que o projeto faz, como funciona e qual problema ele resolve.",
           "descricao": [
@@ -705,7 +762,7 @@ window.MOSTRA = {
           "alunos": [
             "Jean Petter Justiniano Leal"
           ],
-          "orientador": "",
+          "professor": "Drº Eng. Ciro Egoavil",
           "semestre": "2026.2",
           "resumo": "Protótipo de rastreador solar de dois eixos controlado por ESP32, com telemetria IoT em tempo real. Em campo, gerou o dobro da energia de um painel fotovoltaico fixo.",
           "descricao": [
@@ -771,7 +828,7 @@ window.MOSTRA = {
           "alunos": [
             "Vitor Lima Calzolari"
           ],
-          "orientador": "",
+          "professor": "Drº Eng. Ciro Egoavil",
           "semestre": "2026.2",
           "resumo": "Monitor de temperatura inspirado no gerenciamento térmico de data centers: mede sem contato com um sensor infravermelho, aciona alarme local e envia alertas pelo Telegram, com histórico em banco de dados.",
           "descricao": [
@@ -854,128 +911,166 @@ window.MOSTRA = {
           "links": []
         },
         {
-          "id": "smp-exemplo-03",
-          "exemplo": true,
-          "titulo": "Projeto de exemplo 03",
+          "id": "smp-irrigador-automatico",
+          "titulo": "Irrigador Automático com ESP32",
           "alunos": [
-            "Integrante A (exemplo)",
-            "Integrante B (exemplo)",
-            "Integrante C (exemplo)",
-            "Integrante D (exemplo)"
+            "Caio Henrique Mendes Mera"
           ],
-          "orientador": "Professor(a) responsável (exemplo)",
+          "professor": "Drº Eng. Ciro Egoavil",
           "semestre": "2026.2",
-          "resumo": "Texto de exemplo. Resuma em duas ou três frases o que o projeto faz, como funciona e qual problema ele resolve.",
+          "resumo": "Irrigação automática para plantas ornamentais com ESP32 e sensor de solo CWT-Soil (RS-485, Modbus RTU), válvula solenoide, monitoramento pela plataforma Blynk e alimentação por painel solar.",
           "descricao": [
-            "Texto de exemplo. Use este espaço para apresentar o projeto com mais detalhes: o objetivo, o princípio de funcionamento e como o circuito ou sistema foi organizado em blocos.",
-            "Descreva também as etapas de desenvolvimento — estudo teórico, simulação, montagem, testes e medições — e os principais resultados obtidos, comparando-os com o que era esperado.",
-            "Por fim, registre as dificuldades encontradas, as melhorias possíveis e o que o grupo aprendeu com o trabalho."
+            "O projeto consiste no desenvolvimento de um sistema inteligente de irrigação automática para plantas ornamentais, incluindo samambaia, lírio-da-paz e dracaena. A solução utiliza um microcontrolador ESP32 integrado a um sensor de umidade e temperatura do solo CWT-Soil, com comunicação RS-485 e protocolo Modbus RTU, permitindo acompanhar as condições do solo e controlar a irrigação de acordo com as necessidades específicas de cada espécie vegetal.",
+            "Com base nas leituras realizadas, o sistema controla automaticamente uma válvula solenoide de 12 V, responsável por liberar ou interromper o fluxo de água. O firmware implementa mecanismos de proteção, como tempo máximo de irrigação, intervalo mínimo entre ciclos e identificação de falhas na comunicação com o sensor, contribuindo para a segurança e a confiabilidade do funcionamento.",
+            "As informações de monitoramento são apresentadas localmente em um display OLED e disponibilizadas remotamente por meio da plataforma Blynk, que também permite o acionamento manual do sistema pelo celular. A alimentação é realizada por meio de um painel solar associado a uma bateria de lítio, proporcionando maior autonomia energética.",
+            "O projeto também contempla o desenvolvimento de um servidor próprio em Python para registro das leituras e dos eventos de acionamento da válvula, com possibilidade de exportação dos dados em formato CSV. Adicionalmente, foram desenvolvidos procedimentos de calibração do sensor para solo argiloso, firmware, scripts de calibração, esquemático eletrônico, projeto de placa de circuito impresso no KiCad e modelos tridimensionais da estrutura de proteção.",
+            "A solução integra sistemas embarcados, instrumentação, comunicação industrial, automação, energia renovável e Internet das Coisas (IoT), demonstrando a aplicação dessas tecnologias no desenvolvimento de sistemas inteligentes de irrigação e gerenciamento de recursos hídricos."
           ],
           "fotos": [
             {
-              "src": "assets/img/exemplos/exemplo-5.svg",
-              "legenda": "Vista geral do protótipo (exemplo)"
+              "src": "assets/img/projetos/smp-irrigador-automatico/caio1.jpg",
+              "legenda": ""
             },
             {
-              "src": "assets/img/exemplos/exemplo-6.svg",
-              "legenda": "Detalhe da montagem (exemplo)"
+              "src": "assets/img/projetos/smp-irrigador-automatico/caio2.jpg",
+              "legenda": ""
             },
             {
-              "src": "assets/img/exemplos/exemplo-7.svg",
-              "legenda": "Teste em bancada (exemplo)"
-            },
-            {
-              "src": "assets/img/exemplos/exemplo-8.svg",
-              "legenda": "Resultado da medição (exemplo)"
+              "src": "assets/img/projetos/smp-irrigador-automatico/caio3.jpg",
+              "legenda": ""
             }
           ],
           "tags": [
-            "Microcontrolador",
-            "Sensores",
-            "UART"
+            "ESP32",
+            "Modbus RTU",
+            "Blynk",
+            "Energia solar"
           ],
           "tecnico": [
             {
               "rotulo": "Microcontrolador",
-              "valor": "Ex.: modelo e família do microcontrolador"
+              "valor": "ESP32"
             },
             {
-              "rotulo": "Periféricos e sensores",
+              "rotulo": "Sensor",
+              "valor": "CWT-Soil (umidade e temperatura do solo), com comunicação RS-485 e protocolo Modbus RTU"
+            },
+            {
+              "rotulo": "Atuador",
+              "valor": "Válvula solenoide de 12 V"
+            },
+            {
+              "rotulo": "Proteções do firmware",
               "valor": [
-                "Ex.: conversor A/D",
-                "Ex.: timers e PWM",
-                "Ex.: comunicação serial",
-                "Ex.: sensores e display"
+                "Tempo máximo de irrigação",
+                "Intervalo mínimo entre ciclos",
+                "Identificação de falhas na comunicação com o sensor"
               ]
             },
             {
-              "rotulo": "Ferramentas e software",
+              "rotulo": "Interface",
               "valor": [
-                "Ex.: IDE e compilador",
-                "Ex.: simulador",
-                "Ex.: gravador/programador"
+                "Display OLED local",
+                "Plataforma Blynk, com acionamento manual pelo celular"
               ]
             },
             {
-              "rotulo": "Linguagem",
-              "valor": "Ex.: C ou Assembly"
+              "rotulo": "Alimentação",
+              "valor": "Painel solar com bateria de lítio"
+            },
+            {
+              "rotulo": "Registro de dados",
+              "valor": "Servidor próprio em Python, com exportação em CSV"
+            },
+            {
+              "rotulo": "Desenvolvimento",
+              "valor": [
+                "Calibração do sensor para solo argiloso",
+                "Esquemático e placa de circuito impresso no KiCad",
+                "Modelos 3D da estrutura de proteção"
+              ]
             }
           ],
           "links": []
         },
         {
-          "id": "smp-exemplo-04",
-          "exemplo": true,
-          "titulo": "Projeto de exemplo 04",
+          "id": "smp-pedaleira-efeitos",
+          "titulo": "Pedaleira Digital de Efeitos de Áudio: Processamento em LabVIEW, Controle Físico por ESP32 e Espectro em Tempo Real",
           "alunos": [
-            "Integrante A (exemplo)",
-            "Integrante B (exemplo)",
-            "Integrante C (exemplo)"
+            "Enzo Zidane Rodrigues Costa da Silva"
           ],
-          "orientador": "Professor(a) responsável (exemplo)",
+          "professor": "Drº Eng. Ciro Egoavil",
           "semestre": "2026.2",
-          "resumo": "Texto de exemplo. Resuma em duas ou três frases o que o projeto faz, como funciona e qual problema ele resolve.",
+          "resumo": "Pedaleira digital de efeitos para contrabaixo, com processamento de sinais no LabVIEW, controle físico por ESP32 e espectro de áudio em tempo real em display TFT.",
           "descricao": [
-            "Texto de exemplo. Use este espaço para apresentar o projeto com mais detalhes: o objetivo, o princípio de funcionamento e como o circuito ou sistema foi organizado em blocos.",
-            "Descreva também as etapas de desenvolvimento — estudo teórico, simulação, montagem, testes e medições — e os principais resultados obtidos, comparando-os com o que era esperado.",
-            "Por fim, registre as dificuldades encontradas, as melhorias possíveis e o que o grupo aprendeu com o trabalho."
+            "O projeto consiste no desenvolvimento de uma pedaleira digital de efeitos de áudio para contrabaixo, integrando processamento digital de sinais no LabVIEW e controle físico por meio de um microcontrolador ESP32. A proposta busca reproduzir efeitos tradicionalmente encontrados em pedais analógicos por meio de algoritmos digitais, permitindo combinar diferentes efeitos e controlar seus parâmetros em tempo real.",
+            "O áudio do instrumento é capturado por uma interface USB, com taxa de amostragem de 22.050 Hz e resolução de 16 bits, sendo encaminhado ao LabVIEW para processamento. O sistema implementa três efeitos digitais em cadeia: Bitcrusher, que reduz a resolução das amostras para produzir características sonoras semelhantes às de videogames antigos; Distorção, que aplica ganho ajustável e saturação por meio de uma função matemática de transferência suave; e Tremolo, que modula periodicamente a amplitude do sinal utilizando um oscilador senoidal com frequência ajustável. Cada efeito possui controle independente de ativação, permitindo sua utilização individual ou combinada.",
+            "A interface física é construída com um ESP32, três botões para ativação dos efeitos, um potenciômetro para ajuste de intensidade e três LEDs indicadores de estado. A comunicação entre o microcontrolador e o LabVIEW ocorre por comunicação serial, utilizando velocidade de 115200 baud e atualização dos comandos a cada 50 ms.",
+            "Além do processamento de áudio, o LabVIEW realiza a Transformada Rápida de Fourier (FFT), permitindo analisar o conteúdo espectral do sinal. As frequências são agrupadas em 32 bandas logarítmicas, abrangendo a faixa de 40 Hz a 8 kHz. Essas informações são transmitidas ao ESP32, responsável por apresentar o espectro de áudio em tempo real em um display TFT colorido com controlador ST7789.",
+            "O protótipo foi inicialmente montado em protoboard e posteriormente acondicionado em uma estrutura física com os controles instalados na tampa. Os testes realizados com o contrabaixo demonstraram o funcionamento dos três efeitos implementados. Como limitação identificada, o sistema apresenta latência aproximada de 0,45 segundo, associada ao processamento em blocos de 10.000 amostras.",
+            "O projeto integra processamento digital de sinais, programação gráfica, sistemas embarcados, comunicação serial e instrumentação eletrônica, demonstrando a aplicação conjunta de hardware e software no desenvolvimento de equipamentos musicais digitais."
           ],
           "fotos": [
             {
-              "src": "assets/img/exemplos/exemplo-8.svg",
-              "legenda": "Vista geral do protótipo (exemplo)"
+              "src": "assets/img/projetos/smp-pedaleira-efeitos/zidane1.jpg",
+              "legenda": ""
+            },
+            {
+              "src": "assets/img/projetos/smp-pedaleira-efeitos/zidane2.jpg",
+              "legenda": ""
+            },
+            {
+              "src": "assets/img/projetos/smp-pedaleira-efeitos/zidane3.jpg",
+              "legenda": ""
+            },
+            {
+              "src": "assets/img/projetos/smp-pedaleira-efeitos/zidane4.jpg",
+              "legenda": ""
             }
           ],
           "tags": [
-            "Sensores",
-            "UART",
-            "Firmware em C"
+            "LabVIEW",
+            "ESP32",
+            "Processamento de sinais",
+            "FFT"
           ],
           "tecnico": [
             {
-              "rotulo": "Microcontrolador",
-              "valor": "Ex.: modelo e família do microcontrolador"
+              "rotulo": "Processamento de áudio",
+              "valor": "LabVIEW"
             },
             {
-              "rotulo": "Periféricos e sensores",
+              "rotulo": "Aquisição",
+              "valor": "Interface de áudio USB, 22.050 Hz e 16 bits"
+            },
+            {
+              "rotulo": "Efeitos em cadeia",
               "valor": [
-                "Ex.: conversor A/D",
-                "Ex.: timers e PWM",
-                "Ex.: comunicação serial",
-                "Ex.: sensores e display"
+                "Bitcrusher",
+                "Distorção com ganho ajustável e saturação suave",
+                "Tremolo com oscilador senoidal de frequência ajustável"
               ]
             },
             {
-              "rotulo": "Ferramentas e software",
+              "rotulo": "Controle físico",
               "valor": [
-                "Ex.: IDE e compilador",
-                "Ex.: simulador",
-                "Ex.: gravador/programador"
+                "ESP32",
+                "3 botões de ativação dos efeitos",
+                "Potenciômetro de intensidade",
+                "3 LEDs indicadores de estado"
               ]
             },
             {
-              "rotulo": "Linguagem",
-              "valor": "Ex.: C ou Assembly"
+              "rotulo": "Comunicação",
+              "valor": "Serial a 115200 baud, com atualização dos comandos a cada 50 ms"
+            },
+            {
+              "rotulo": "Análise espectral",
+              "valor": "FFT em 32 bandas logarítmicas (40 Hz a 8 kHz), exibida em display TFT com controlador ST7789"
+            },
+            {
+              "rotulo": "Limitação identificada",
+              "valor": "Latência aproximada de 0,45 s, associada ao processamento em blocos de 10.000 amostras"
             }
           ],
           "links": []

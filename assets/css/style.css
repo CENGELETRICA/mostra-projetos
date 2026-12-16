@@ -218,9 +218,10 @@ main { padding: clamp(28px, 4.5vw, 52px) 0 clamp(56px, 8vw, 96px); outline: none
 .spec ul { margin: 0; padding: 0; list-style: none; }
 .people li { display: flex; align-items: center; gap: 10px; padding: 5px 0; font-size: 15px; }
 .avatar { display: inline-grid; place-items: center; width: 30px; height: 30px; flex: none; border-radius: 50%; background: #fff; border: 1px solid var(--line-2); font-size: 13px; font-weight: 600; color: var(--ink-2); }
-.meta { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 6px 16px; margin: 14px 0 0; font-size: 14px; }
-.meta dt { color: var(--ink-3); }
-.meta dd { margin: 0; color: var(--ink); }
+.meta { margin: 16px 0 0; padding-top: 14px; border-top: 1px dashed var(--line-2); font-size: 15px; }
+.meta dt { font-size: 13px; font-weight: 600; color: var(--ink-3); margin-top: 10px; }
+.meta dt:first-child { margin-top: 0; }
+.meta dd { margin: 2px 0 0; color: var(--ink); }
 .tech { margin: 0; }
 .tech dt { font-size: 13px; font-weight: 600; color: var(--ink-3); margin-top: 14px; }
 .tech dt:first-child { margin-top: 0; }

@@ -34,7 +34,7 @@ Modelo de projeto:
   "id": "smp-estacao-monitoramento",
   "titulo": "Nome do projeto",
   "alunos": ["Nome Sobrenome", "Nome Sobrenome"],
-  "orientador": "Prof. Nome Sobrenome",
+  "professor": "Drº Eng. Ciro Egoavil",
   "semestre": "2026.2",
   "resumo": "Duas ou três frases para o card.",
   "descricao": [
